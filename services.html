@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services &amp; 2025 Prices | Anna's Pretty Nails</title>
+  <meta name="description" content="Explore Anna's Pretty Nails 2025 services and pricing in Toronto: manicures, pedicures, Shellac, Dip Powder, Bio Gel & Powder Gel extensions, waxing, threading & tinting." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Shrikhand&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Playful Red & White Checkered Awning Trim -->
+  <div class="top-awning checkered-red-sm" aria-hidden="true"></div>
+
+  <!-- Shared Top Main Menu -->
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand-link" aria-label="Anna's Pretty Nails Home">
+        <img src="assets/annas-logo.png" alt="Anna's" class="brand-logo" width="140" height="40" />
+      </a>
+
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html" class="active" aria-current="page">Services</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="tel:+14167893551" class="nav-phone">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+          (416) 789-3551
+        </a>
+      </div>
+
+      <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+          <line x1="4" y1="6" x2="20" y2="6" />
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="18" x2="20" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav" class="mobile-drawer" data-mobile-drawer>
+      <ul>
+        <li><a href="index.html" class="mobile-link">Home <span>&rarr;</span></a></li>
+        <li><a href="services.html" class="mobile-link active" aria-current="page">Services &amp; Prices <span>&rarr;</span></a></li>
+        <li><a href="contact.html" class="mobile-link">Contact Us <span>&rarr;</span></a></li>
+      </ul>
+      <a href="tel:+14167893551" class="nav-phone mobile-call">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+        </svg>
+        Call (416) 789-3551
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Playful Checkered Page Banner -->
+    <section class="page-hero checkered-red">
+      <div class="container">
+        <div class="page-hero-card">
+          <span class="sticker sticker-yellow sticker-tilt-left">Salon Menu</span>
+          <h1>Services &amp; Prices</h1>
+          <p>
+            All prices are in Canadian dollars. Filter by counter below or search for your favourite nail, waxing, threading, or tinting treatment.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sticky Filter Pills & Search Bar -->
+    <div class="menu-controls-wrap">
+      <div class="container menu-controls">
+        <div class="filter-pills" role="group" aria-label="Filter services by category">
+          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All Services</button>
+          <button type="button" class="filter-btn" data-filter="hands" aria-pressed="false">Hands</button>
+          <button type="button" class="filter-btn" data-filter="feet" aria-pressed="false">Feet</button>
+          <button type="button" class="filter-btn" data-filter="combinations" aria-pressed="false">Combinations</button>
+          <button type="button" class="filter-btn" data-filter="extensions" aria-pressed="false">Nail Extensions</button>
+          <button type="button" class="filter-btn" data-filter="waxing" aria-pressed="false">Waxing</button>
+          <button type="button" class="filter-btn" data-filter="threading" aria-pressed="false">Threading</button>
+          <button type="button" class="filter-btn" data-filter="tinting" aria-pressed="false">Tinting</button>
+        </div>
+
+        <label class="menu-search">
+          <span class="sr-only">Search services</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <input type="search" data-menu-search placeholder="Search Shellac, Pedicure, Brows..." autocomplete="off" />
+        </label>
+      </div>
+    </div>
+
+    <!-- Full 2025 Price Menu -->
+    <section class="services-main tile-grid-bg" aria-label="Complete services and price list">
+      <div class="container">
+        <div class="menu-grid">
+
+          <!-- 1. HANDS -->
+          <article id="hands" class="menu-card" data-service-category="hands">
+            <div class="counter-header checkered-red-sm">
+              <h2 class="counter-plaque counter-plaque--red" style="margin: 0;">Hands</h2>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-meta">
+                <span>Nails &bull; Manicures &amp; Dip</span>
+                <span>10 Treatments</span>
+              </div>
+              <ul class="price-list">
+                <li class="price-item">
+                  <span class="price-item-name">Manicure</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$30</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Polish Change</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$20</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Cut &amp; File</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$18</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Shellac Manicure</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$45</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Shellac Polish Change</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$35</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Shellac Removal + Cut &amp; File</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$20</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Shellac Removal + Cut, File &amp; Polish</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$25</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Dip Manicure</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$55</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Dip Polish Change</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$45</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Dip Nail Extensions</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$65</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 2. FEET + COMBINATIONS STACKED CLEANLY IN RIGHT COLUMN -->
+          <div style="display: flex; flex-direction: column; gap: 2rem;">
+            <!-- FEET -->
+            <article id="feet" class="menu-card" data-service-category="feet">
+              <div class="counter-header checkered-blue">
+                <h2 class="counter-plaque counter-plaque--blue" style="margin: 0;">Feet</h2>
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-meta">
+                  <span>Nails &bull; Pedicures</span>
+                  <span>5 Treatments</span>
+                </div>
+                <ul class="price-list">
+                  <li class="price-item">
+                    <span class="price-item-name">Pedicure</span>
+                    <span class="price-dots" aria-hidden="true"></span>
+                    <span class="price-item-value">$40</span>
+                  </li>
+                  <li class="price-item">
+                    <span class="price-item-name">Polish Change</span>
+                    <span class="price-dots" aria-hidden="true"></span>
+                    <span class="price-item-value">$22</span>
+                  </li>
+                  <li class="price-item">
+                    <span class="price-item-name">Cut &amp; File</span>
+                    <span class="price-dots" aria-hidden="true"></span>
+                    <span class="price-item-value">$20</span>
+                  </li>
+                  <li class="price-item">
+                    <span class="price-item-name">Shellac Pedicure</span>
+                    <span class="price-dots" aria-hidden="true"></span>
+                    <span class="price-item-value">$55</span>
+                  </li>
+                  <li class="price-item">
+                    <span class="price-item-name">Shellac Polish Change</span>
+                    <span class="price-dots" aria-hidden="true"></span>
+                    <span class="price-item-value">$35</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- COMBINATIONS -->
+            <article id="combinations" class="menu-card" data-service-category="combinations">
+              <div class="counter-header checkered-red-sm">
+                <h2 class="counter-plaque counter-plaque--red" style="margin: 0;">Combinations</h2>
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-meta">
+                  <span>Nails &bull; Mani + Pedi Specials</span>
+                  <span>4 Packages</span>
+                </div>
+                <ul class="price-list">
+                  <li class="price-item">
+                    <span class="price-item-name">Manicure + Pedicure</span>
+                    <span class="price-dots" aria-hidden="true"></span>
+                    <span class="price-item-value">$68</span>
+                  </li>
+                  <li class="price-item">
+                    <span class="price-item-name">Standard Manicure + Shellac Pedicure</span>
+                    <span class="price-dots" aria-hidden="true"></span>
+                    <span class="price-item-value">$83</span>
+                  </li>
+                  <li class="price-item">
+                    <span class="price-item-name">Shellac Manicure + Standard Pedicure</span>
+                    <span class="price-dots" aria-hidden="true"></span>
+                    <span class="price-item-value">$83</span>
+                  </li>
+                  <li class="price-item">
+                    <span class="price-item-name">Shellac Manicure + Shellac Pedicure</span>
+                    <span class="price-dots" aria-hidden="true"></span>
+                    <span class="price-item-value">$98</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <!-- 3. NAIL EXTENSIONS (FULL WIDTH 2-COL) -->
+          <article id="extensions" class="menu-card menu-card--full" data-service-category="extensions">
+            <div class="counter-header checkered-green">
+              <h2 class="counter-plaque counter-plaque--green" style="margin: 0;">Nail Extensions</h2>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-meta">
+                <span>Powder Gel &amp; Bio Gel</span>
+                <span>7 Treatments</span>
+              </div>
+              <ul class="price-list price-list--2col">
+                <li class="price-item">
+                  <span class="price-item-name">Powder Gel Set</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$60</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Bio Gel Overlay</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$60</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Powder Gel Overlay</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$50</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Bio Gel Fill</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$50</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Powder Gel Fill</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$45</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Nail Extension Removal</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$25</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Bio Gel Set</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$70</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- ADD-ON MARQUEE NOTE FROM BROCHURE -->
+          <div class="addon-callout" data-addon-banner>
+            <strong>&#10024; Nail Extras:</strong>
+            <span>Long-Wear Polish / French / Nail Art / Shellac Removal &mdash; Available for an additional cost.</span>
+          </div>
+
+          <!-- 4. WAXING SERVICES (FULL WIDTH 2-COL) -->
+          <article id="waxing" class="menu-card menu-card--full" data-service-category="waxing">
+            <div class="counter-header checkered-red-sm">
+              <h2 class="counter-plaque counter-plaque--red" style="margin: 0;">Waxing Services</h2>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-meta">
+                <span>Face, Body &amp; Combos</span>
+                <span>22 Treatments</span>
+              </div>
+              <ul class="price-list price-list--2col">
+                <li class="price-item">
+                  <span class="price-item-name">Eyebrows</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$20</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Under Arm</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$20</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Lip</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$15</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Chest</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$65</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Chin</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$15</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Back</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$50+</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Lip &amp; Chin</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$28</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Bikini Line</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$30+</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Lip and Eyebrow</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$32</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Brazilian</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$50+</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Full Face</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$45+</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Full Leg &amp; Bikini Line</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$90</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Full Leg</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$65</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Full Leg &amp; Brazilian</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$110</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Lower Leg</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$35</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Upper Leg &amp; Bikini Line</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$65</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Upper Leg</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$40</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Lower Leg &amp; Bikini Line</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$60</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Full Arm</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$50</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Upper Leg &amp; Brazilian</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$85</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Half Arm</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$30</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Lower Leg &amp; Brazilian</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$80</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 5. THREADING -->
+          <article id="threading" class="menu-card" data-service-category="threading">
+            <div class="counter-header checkered-blue">
+              <h2 class="counter-plaque counter-plaque--blue" style="margin: 0;">Threading</h2>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-meta">
+                <span>Precision Facial Shaping</span>
+                <span>4 Treatments</span>
+              </div>
+              <ul class="price-list">
+                <li class="price-item">
+                  <span class="price-item-name">Eyebrows</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$25</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Lip</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$20</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Eyebrows &amp; Lip</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$42</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Full Face</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$55+</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 6. TINTING -->
+          <article id="tinting" class="menu-card" data-service-category="tinting">
+            <div class="counter-header checkered-green">
+              <h2 class="counter-plaque counter-plaque--green" style="margin: 0;">Tinting</h2>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-meta">
+                <span>Brows &amp; Lashes</span>
+                <span>3 Treatments</span>
+              </div>
+              <ul class="price-list">
+                <li class="price-item">
+                  <span class="price-item-name">Eyebrows</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$30+</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Eyelashes</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$40</span>
+                </li>
+                <li class="price-item">
+                  <span class="price-item-name">Eyebrows &amp; Eyelashes</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <span class="price-item-value">$60</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <!-- Empty Search State -->
+        <div class="empty-state" data-empty-state>
+          <h3>No matching services found</h3>
+          <p style="color: var(--ink-muted); margin-bottom: 1.25rem;">
+            Try clearing your search or switching back to all services.
+          </p>
+          <button type="button" class="btn btn-primary" data-reset-filter>Show All Services</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Booking CTA -->
+    <section class="cta-banner-wrap" style="background: var(--cream); border-top: 2.5px solid var(--ink);">
+      <div class="container">
+        <div class="cta-banner checkered-red">
+          <div class="cta-banner-inner">
+            <div>
+              <span class="sticker sticker-yellow">Book Your Visit</span>
+              <h2>See something you love?</h2>
+              <p>
+                Give us a quick call at <strong>(416) 789-3551</strong> to book your spot, or stop by 1132 Eglinton Ave W in Upper Village!
+              </p>
+            </div>
+            <div class="cta-banner-actions">
+              <a href="tel:+14167893551" class="btn btn-primary">Call (416) 789-3551</a>
+              <a href="contact.html" class="btn btn-secondary">Contact &amp; Map</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <div class="checkered-divider checkered-red-sm" aria-hidden="true"></div>
+  <footer class="site-footer">
+    <div class="container footer-body">
+      <div>
+        <img src="assets/annas-logo-white.png" alt="Anna's Pretty Nails" class="footer-logo" width="154" height="44" />
+        <p class="footer-about">
+          Upper Village's bright, friendly neighbourhood nail salon for manicures, pedicures, gel extensions, waxing, threading &amp; tinting.
+        </p>
+        <span class="sticker sticker-yellow">Upper Village &bull; Toronto</span>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Explore</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services &amp; Prices</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li>
+            <a
+              href="https://www.google.com/maps/place/Anna's+Pretty+Nails/@43.699691,-79.4349134,17z/data=!3m1!4b1!4m6!3m5!1s0x882b3398c26f76df:0x4ed52f2d3080051c!8m2!3d43.6996872!4d-79.4323385!16s%2Fg%2F1tgm3h96?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Google Maps Listing &nearr;</a>
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Visit &amp; Call</h3>
+        <p class="footer-text">1132 Eglinton Ave W<br />Toronto, ON M6C 2E2</p>
+        <p class="footer-text">Tel: <a href="tel:+14167893551">(416) 789-3551</a></p>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Salon Hours</h3>
+        <p class="footer-text"><strong>Monday:</strong> Closed</p>
+        <p class="footer-text"><strong>Tue &ndash; Fri:</strong> 9:00 AM &ndash; 7:00 PM</p>
+        <p class="footer-text"><strong>Saturday:</strong> 9:00 AM &ndash; 6:00 PM</p>
+        <p class="footer-text"><strong>Sunday:</strong> 10:00 AM &ndash; 6:00 PM</p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>&copy; 2026 Anna's Pretty Nails. All rights reserved.</span>
+      <span>1132 Eglinton Ave W &bull; Toronto, Ontario</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
